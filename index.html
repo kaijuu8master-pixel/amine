@@ -1,33 +1,137 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amine Zaki - Potato Chips</title>
-    <link rel="stylesheet" href="/style.css"> </head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173f2d">
+<title>amine ezzaky | من خيرات الأرض إلى مائدتك</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#173f2d;--green2:#24583e;--sage:#aabe91;--cream:#f7f5e9;--paper:#fffef8;--ink:#1b3024;--muted:#718071;--line:#e8e9dc;--gold:#e7b75e;--shadow:0 16px 45px #19392718}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'Noto Sans Arabic',sans-serif;line-height:1.7}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.container{width:min(1180px,calc(100% - 36px));margin:auto}
+.topline{background:#e8edda;color:var(--green);font-size:11px;text-align:center;padding:7px}.header{position:sticky;top:0;z-index:20;background:#fffef8ed;backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.header-inner{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:10px}.mark{width:42px;height:42px;border-radius:14px 14px 14px 5px;background:var(--green);display:grid;place-items:center;color:#fff}.brand-name{font:800 21px 'DM Sans';direction:ltr}.brand-sub{font-size:10px;color:var(--muted)}nav{display:flex;gap:22px;font-size:12px;color:#526858}nav a:hover{color:var(--green2)}.header-actions{display:flex;gap:9px;align-items:center}
+.btn,.icon-btn{border:0;border-radius:999px;background:var(--green);color:white;padding:11px 18px;font-weight:800;font-size:12px;box-shadow:0 7px 18px #173f2d20}.btn:hover{background:var(--green2)}.icon-btn{background:white;color:var(--green);border:1px solid var(--line);padding:10px 14px}.count{background:var(--gold);color:#392914;border-radius:50px;padding:1px 6px;margin-right:4px}
+.hero{padding:30px 0 48px}.hero-shell{min-height:430px;background:var(--green);border-radius:28px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;position:relative}.hero-copy{padding:58px 7%;display:flex;flex-direction:column;justify-content:center;color:#f4f3e6}.eyebrow{font-size:11px;font-weight:800;color:#d6e5b8;letter-spacing:.5px}.hero h1{font-size:clamp(32px,4vw,52px);line-height:1.4;margin:16px 0 10px}.hero h1 span{color:#d4e3b2}.hero p{font-size:13px;color:#c5d3c2;max-width:460px}.hero-img{min-height:430px;background:linear-gradient(90deg,#173f2d00,#173f2d33),url('assets/potatoes.webp') center/cover}.perks{display:flex;gap:16px;flex-wrap:wrap;margin-top:22px;font-size:10px;color:#d8e8b9}
+.section{padding:52px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px}.kicker{font-size:11px;color:var(--green2);font-weight:800}.section h2{font-size:30px;margin:0}.muted{color:var(--muted);font-size:12px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.chip{border:1px solid var(--line);background:#fffef8;border-radius:99px;padding:8px 16px;color:#617261;font-size:11px;font-weight:700}.chip.active{background:var(--green);color:white;border-color:var(--green)}.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tools input,.tools select{border:1px solid var(--line);border-radius:99px;background:#fffef8;padding:9px 14px;font-size:11px;min-width:180px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.product{background:var(--paper);border:1px solid #173f2d12;border-radius:18px;overflow:hidden;transition:.2s;position:relative}.product:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.product img{width:100%;height:190px;object-fit:cover;display:block;background:#e8e8d8}.product-info{padding:14px}.tag{font-size:9px;color:var(--green);background:#e4edcf;border-radius:99px;padding:4px 9px;display:inline-block}.product h3{font-size:14px;margin:8px 0 4px}.product p{font-size:10px;color:var(--muted);min-height:36px;margin:0}.product-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding-top:10px;border-top:1px solid #f0f0e7}.price{font:800 17px 'DM Sans';direction:ltr;color:var(--green)}.price small{font:500 9px 'Noto Sans Arabic';color:var(--muted);direction:rtl}
+.feature{background:#e2e9d2;border-radius:24px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}.feature img{width:100%;height:100%;min-height:260px;object-fit:cover}.feature-copy{padding:36px;display:flex;flex-direction:column;justify-content:center}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px}.step b{color:var(--green2)}footer{background:var(--green);color:#e8efdb;padding:34px 0;margin-top:40px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-row p{color:#b9c9b5;font-size:11px}.admin-link{background:none;border:0;color:#d7e6c2;text-decoration:underline}
+.overlay{display:none;position:fixed;inset:0;z-index:50;background:#081d12b8;backdrop-filter:blur(3px);align-items:center;justify-content:center;padding:14px}.overlay.show{display:flex}.panel{width:min(920px,100%);max-height:94vh;overflow:auto;background:var(--paper);border-radius:22px;box-shadow:var(--shadow);padding:22px}.panel-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:16px}.panel-head h2{font-size:18px;margin:0}.close{border:0;border-radius:50%;width:34px;height:34px;background:#e8edda;color:var(--green);font-size:20px}
+.cart-list{display:grid;gap:10px}.cart-row{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:9px 0}.cart-row img{width:64px;height:64px;object-fit:cover;border-radius:10px}.qty{display:flex;gap:6px;align-items:center}.qty button{border:1px solid var(--line);background:#f7f8f1;border-radius:7px;padding:3px 8px}.cart-total{background:#e5edcf;padding:14px;border-radius:12px;margin:14px 0;display:flex;justify-content:space-between;font-weight:800}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field{display:flex;flex-direction:column;gap:4px;margin-bottom:9px}.field label{font-size:10px;font-weight:700;color:#536656}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:9px 11px;background:white;font-size:11px;color:var(--ink)}.field textarea{min-height:58px}.full{grid-column:1/-1}
+.admin-wrap{display:none;position:fixed;inset:0;z-index:70;background:#08190fdb;overflow:auto;padding:16px}.admin-wrap.show{display:block}.admin-frame{max-width:1120px;margin:15px auto;background:#f7f8f1;border-radius:22px;padding:22px;min-height:calc(100vh - 30px)}.admin-top{display:flex;justify-content:space-between;gap:15px;align-items:center;margin-bottom:18px}.admin-top h2{margin:4px 0;font-size:26px}.admin-top p,.admin-note{font-size:11px;color:var(--muted)}.admin-login{max-width:380px;margin:6vh auto;background:white;border:1px solid var(--line);border-radius:18px;padding:24px;text-align:center}.admin-login input{width:100%;padding:12px;border:1px solid var(--line);border-radius:9px;text-align:center;margin:10px 0}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}.tabs button{border:1px solid var(--line);border-radius:99px;padding:8px 14px;background:white;font-size:11px}.tabs button.active{background:var(--green);color:white}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.stat,.admin-box{background:white;border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}.stat span{display:block;color:var(--muted);font-size:10px}.stat b{font:800 22px 'DM Sans'}.admin-box h3{font-size:14px;margin:0 0 12px}.admin-table{width:100%;border-collapse:collapse;font-size:10px;min-width:550px}.admin-table th,.admin-table td{border-bottom:1px solid var(--line);padding:9px;text-align:right}.admin-table th{background:#f7f8f1}.product-admin{display:grid;grid-template-columns:54px 1fr;gap:10px;padding:10px;border:1px solid var(--line);border-radius:12px;margin:8px 0;background:white}.product-admin img{width:54px;height:54px;object-fit:cover;border-radius:8px}.product-admin input{width:80px;padding:6px;border:1px solid var(--line);border-radius:6px}.admin-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}.admin-actions button{border:0;border-radius:7px;padding:6px 10px;font-size:10px;background:#e7efda;color:var(--green)}.danger{background:#f8e8e1!important;color:#9b4b37!important}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)}nav{gap:12px}}@media(max-width:650px){nav{display:none}.hero-shell{grid-template-columns:1fr}.hero-img{min-height:230px;order:-1}.hero-copy{padding:28px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.product img{height:135px}.product-info{padding:10px}.product h3{font-size:12px}.product p{font-size:9px}.price{font-size:14px}.feature{grid-template-columns:1fr}.feature img{min-height:180px}.steps{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.full{grid-column:auto}.stats{grid-template-columns:repeat(2,1fr)}.admin-frame{padding:12px}.cart-row{grid-template-columns:52px 1fr auto}.cart-row img{width:52px;height:52px}}
+</style>
+</head>
 <body>
-
-    <div class="container">
-        <div class="product-card">
-            <div class="product-image">
-                <img src="https://images.unsplash.com/photo-1566478989037-eec170784d0b?q=80&w=500" alt="Amine Zaki Potato Chips">
-            </div>
-            
-            <div class="product-details">
-                <h1>Amine Zaki</h1>
-                <p class="description">
-                    Delicious, crunchy, and premium quality potato chips. 
-                    The perfect snack for your day!
-                </p>
-                
-                <div class="price-tag">
-                    <span class="currency">10</span> MAD
-                </div>
-
-                <button class="buy-btn">Buy Now</button>
-            </div>
-        </div>
-    </div>
-
-</body>
-</html>
+<div class="topline">توصيل مرن حسب المنطقة · توصيل مجاني للطلبات ابتداءً من 150 درهم</div>
+<header class="header"><div class="container header-inner">
+<a class="brand" href="#home"><span class="mark">✦</span><span><span class="brand-name">amine ezzaky</span><br><span class="brand-sub">بساطة، طعم يستاهل</span></span></a>
+<nav><a href="#home">الرئيسية</a><a href="#shop">تسوّق</a><a href="#story">حكايتنا</a></nav>
+<div class="header-actions"><button class="icon-btn" id="adminOpen">إدارة</button><button class="btn" id="cartOpen">السلة <span id="cartCount" class="count">0</span></button></div>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="container"><div class="hero-shell"><div class="hero-copy"><div class="eyebrow">من خيرات الأرض إلى مائدتك</div><h1>من الأرض إلى مائدتك، <span>كل لقمة لها حكاية.</span></h1><p>نختار لك البطاطس الطازجة والأجبان اللذيذة، ونحضّر وجبات تجمع البساطة بالجودة. تسوّق بسهولة واستمتع بطعم يستاهل.</p><a class="btn" href="#shop" style="align-self:flex-start;margin-top:14px">اكتشف المنتجات ←</a><div class="perks"><span>✓ اختيار بعناية</span><span>✓ طلب سهل</span><span>✓ أسعار واضحة بالدرهم</span></div></div><div class="hero-img"></div></div></div></section>
+<section class="section" id="shop"><div class="container"><div class="section-head"><div><div class="kicker">اختياراتنا اليومية</div><h2>منتجاتنا، بطعم كبير.</h2><p class="muted">اختيارات متنوعة، وأسعار واضحة بالدرهم المغربي.</p></div></div>
+<div class="filters" id="filters"><button class="chip active" data-filter="all">كل المنتجات</button><button class="chip" data-filter="potato">البطاطس</button><button class="chip" data-filter="cheese">الأجبان</button><button class="chip" data-filter="meal">وجبات جاهزة</button><button class="chip" data-filter="combo">العروض</button></div>
+<div class="tools"><input id="search" placeholder="ابحث عن منتج..."><select id="sort"><option value="featured">الأكثر تميزاً</option><option value="low">الثمن: الأقل أولاً</option><option value="high">الثمن: الأعلى أولاً</option><option value="az">الاسم: أ-ي</option></select></div>
+<div class="grid" id="products"></div></div></section>
+<section class="section" id="story"><div class="container feature"><img src="assets/cheese-fries.webp" alt="وجبة بطاطس بالجبن"><div class="feature-copy"><div class="kicker">قليل من الجبن، كثير من اللذة</div><h2>من فطور هادئ إلى عشاء يجمع الأحباب.</h2><p class="muted">الفكرة بسيطة: منتجات نختاروها بعناية، ووجبات نحضّروها باش تزيد المائدة ديالك بنّة وفرحة. مرحباً بك في عالم amine ezzaky.</p></div></div></section>
+<section class="section"><div class="container"><div class="section-head"><div><div class="kicker">اختر طعمك الآن</div><h2>طلبك في ثلاث خطوات.</h2><p class="muted">من اختيار المنتج حتى تأكيد الطلب، كل شيء واضح وبسيط.</p></div></div><div class="steps"><div class="step"><b>01 · اختار اللي بغيتي</b><p class="muted">تصفح البطاطس والأجبان والوجبات، وزيد المنتجات إلى السلة.</p></div><div class="step"><b>02 · راجع السلة ديالك</b><p class="muted">شوف المجموع ومصاريف التوصيل وأي تخفيض قبل ما تأكد الطلب.</p></div><div class="step"><b>03 · أكد الطلب</b><p class="muted">دخل معلومات التواصل والعنوان، ومن بعد صيفط الطلب عبر واتساب المتجر.</p></div></div></div></section>
+</main>
+<footer><div class="container footer-row"><div><strong class="brand-name">amine ezzaky</strong><p>من خيرات الأرض إلى مائدتك. بطاطس، أجبان ووجبات تُضيف لمائدتك مذاقاً أجمل.</p></div><div><p>© 2026 amine ezzaky. جميع الحقوق محفوظة.</p><button class="admin-link" id="adminFooter">إدارة المتجر</button></div></div></footer>
+<div class="overlay" id="cartOverlay"><div class="panel"><div class="panel-head"><h2>سلة مشترياتك</h2><button class="close" data-close="cartOverlay">×</button></div><div id="cartRows" class="cart-list"></div><div class="cart-total"><span>المجموع النهائي المتوقع</span><strong id="total">0 DH</strong></div><div class="form-grid" id="checkoutFields"><div class="field"><label>الاسم الكامل *</label><input id="customerName" required placeholder="الاسم ديالك"></div><div class="field"><label>رقم الهاتف *</label><input id="customerPhone" required placeholder="06XXXXXXXX"></div><div class="field"><label>المدينة *</label><input id="customerCity" required placeholder="مثلاً: مراكش"></div><div class="field"><label>العنوان / الحي</label><input id="customerAddress" placeholder="الحي، الشارع..."></div><div class="field full"><label>كود التخفيض</label><input id="coupon" placeholder="AMINE10"></div></div><button class="btn" id="checkout" style="width:100%">إرسال الطلب عبر واتساب</button><p class="muted" id="checkoutHint">لن يتم خصم أي مبلغ إلكترونياً. سيتم تجهيز ملخص طلبك لإرساله للمتجر.</p></div></div>
+<div class="admin-wrap" id="adminWrap"><div class="admin-frame"><div class="admin-top"><div><div class="kicker">AMINE EZZAKY · LOCAL ADMIN</div><h2>لوحة إدارة المتجر</h2><p>تحكم في المنتجات والطلبات والإعدادات من هذا الجهاز.</p></div><button class="close" id="adminClose">×</button></div><form class="admin-login" id="adminLogin"><h3>🔐 دخول الإدارة</h3><p class="muted">أدخل رمز الإدارة لفتح لوحة التحكم.</p><input type="password" id="pin" placeholder="رمز الإدارة" required><button class="btn">فتح لوحة التحكم</button><small class="muted">الرمز الافتراضي: 2468 — غيّره من الإعدادات بعد الدخول.</small></form><div id="adminApp" hidden><div class="tabs"><button class="active" data-tab="dashboard">نظرة عامة</button><button data-tab="orders">الطلبات</button><button data-tab="products">المنتجات والمخزون</button><button data-tab="settings">الإعدادات</button></div><div id="adminContent"></div></div><p class="admin-note">هذه لوحة محلية تعتمد على تخزين المتصفح. الطلبات لا تنتقل تلقائياً بين الأجهزة ولا تُعدّ بديلاً عن خادم وقاعدة بيانات آمنة.</p></div></div>
+<script>
+(function(){
+'use strict';
+const seed=[
+{id:1,name:'بطاطس طازجة',category:'potato',description:'بطاطس مختارة، مناسبة للقلي والطبخ اليومي.',price:8,unit:'للكيلوغرام',badge:'اختيارنا',image:'assets/potatoes.webp'},
+{id:2,name:'بطاطس مقرمشة',category:'potato',description:'قطع بطاطس شهية لتحضير سريع ومقرمش.',price:15,unit:'500 غرام',badge:'سهل التحضير',image:'assets/fries.webp'},
+{id:3,name:'بطاطس حلوة',category:'potato',description:'اختيار مختلف لمحبي النكهات الطبيعية.',price:18,unit:'للكيلوغرام',badge:'طازجة',image:'assets/sweet-potato.webp'},
+{id:4,name:'جبن طري',category:'cheese',description:'قوام ناعم ومذاق غني للفطور والوصفات.',price:35,unit:'250 غرام',badge:'الأكثر طلباً',image:'assets/soft-cheese.webp'},
+{id:5,name:'موزاريلا',category:'cheese',description:'ذوبان رائع للبيتزا والبطاطس والساندويتش.',price:42,unit:'250 غرام',badge:'للوصفات',image:'assets/mozzarella.webp'},
+{id:6,name:'جبن شيدر',category:'cheese',description:'نكهة قوية ولون ذهبي يكمّل أطباقك.',price:38,unit:'200 غرام',badge:'مذاق غني',image:'assets/cheddar.webp'},
+{id:7,name:'فرايز بالجبن',category:'meal',description:'بطاطس مقرمشة مع صلصة الجبن الشهية.',price:29,unit:'الحصة',badge:'الأكثر شعبية',image:'assets/cheese-fries.webp'},
+{id:8,name:'بطاطس محمّلة',category:'meal',description:'بطاطس مع الجبن والصوص ولمسة توابل.',price:32,unit:'الحصة',badge:'جديد',image:'assets/loaded-potatoes.webp'},
+{id:9,name:'غراتان البطاطس',category:'meal',description:'طبقات بطاطس مع الجبن، بطعم منزلي دافئ.',price:39,unit:'الحصة',badge:'وجبة دافئة',image:'assets/gratin.webp'},
+{id:10,name:'ساندويتش الجبن والبطاطس',category:'meal',description:'ساندويتش مشبع يجمع الجبن والبطاطس.',price:30,unit:'القطعة',badge:'لوجبة سريعة',image:'assets/sandwich.webp'},
+{id:11,name:'وجبة المشاركة',category:'combo',description:'حصتان من البطاطس بالجبن مع صوص جانبي.',price:59,unit:'وجبة لشخصين',badge:'قيمة أفضل',image:'assets/sharing-meal.webp'},
+{id:12,name:'بوكس العائلة',category:'combo',description:'تشكيلة بطاطس وأجبان ووجبات للمشاركة.',price:89,unit:'بوكس عائلي',badge:'عرض مميز',image:'assets/family-box.webp'}
+];
+const read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const write=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+let products=read('amine_products',seed.map(p=>({...p,stock:30,active:true})));
+let orders=read('amine_orders',[]);
+let cart=read('amine_cart',{});
+let settings=Object.assign({whatsapp:'',deliveryFee:15,freeDeliveryAt:150,couponCode:'AMINE10',couponPercent:10},read('amine_settings',{}));
+let pin=read('amine_admin_pin','2468'),filter='all',adminTab='dashboard',unlocked=false;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>Number(n||0).toFixed(2).replace(/\.00$/,'')+' DH';
+function renderProducts(){
+ let q=($('#search').value||'').trim().toLowerCase(),list=products.filter(p=>p.active!==false&&(filter==='all'||p.category===filter)&&(!q||(p.name+' '+p.description).toLowerCase().includes(q)));
+ let sort=$('#sort').value;if(sort==='low')list.sort((a,b)=>a.price-b.price);if(sort==='high')list.sort((a,b)=>b.price-a.price);if(sort==='az')list.sort((a,b)=>a.name.localeCompare(b.name,'ar'));
+ $('#products').innerHTML=list.map(p=>'<article class="product"><img src="'+esc(p.image)+'" alt="'+esc(p.name)+'" loading="lazy"><div class="product-info"><span class="tag">'+esc(p.badge||'مختار بعناية')+'</span><h3>'+esc(p.name)+'</h3><p>'+esc(p.description)+'</p><div class="product-bottom"><div class="price">'+money(p.price)+'<small> / '+esc(p.unit)+'</small></div><button class="btn" data-add="'+p.id+'" '+(p.stock<=0?'disabled':'')+'>أضف +</button></div></div></article>').join('')||'<p class="muted">ما لقيناش هاد المنتج. جرّب كلمة أخرى.</p>';
+}
+function entries(){return Object.keys(cart).map(id=>({p:products.find(x=>x.id===Number(id)),qty:Number(cart[id])})).filter(x=>x.p&&x.qty>0)}
+function subtotal(){return entries().reduce((s,x)=>s+x.p.price*x.qty,0)}
+function discount(){let c=($('#coupon')?.value||'').trim().toUpperCase();return c&&c===String(settings.couponCode).toUpperCase()?subtotal()*Math.max(0,Math.min(80,settings.couponPercent))/100:0}
+function delivery(){return subtotal()===0||subtotal()-discount()>=settings.freeDeliveryAt?0:settings.deliveryFee}
+function renderCart(){
+ let e=entries();$('#cartCount').textContent=e.reduce((s,x)=>s+x.qty,0);
+ $('#cartRows').innerHTML=e.map(x=>'<div class="cart-row"><img src="'+esc(x.p.image)+'"><div><b>'+esc(x.p.name)+'</b><div class="muted">'+money(x.p.price)+' × '+x.qty+'</div><div class="qty"><button data-qty="'+x.p.id+'" data-delta="-1">−</button><span>'+x.qty+'</span><button data-qty="'+x.p.id+'" data-delta="1">+</button><button data-remove="'+x.p.id+'">حذف</button></div></div><b>'+money(x.p.price*x.qty)+'</b></div>').join('')||'<p class="muted">السلة ديالك مازال خاوية. زيد شي منتج يعجبك.</p>';
+ let total=subtotal()-discount()+delivery();$('#total').textContent=money(total);
+}
+function openCart(){renderCart();$('#cartOverlay').classList.add('show')}
+function closeOverlay(){ $('#cartOverlay').classList.remove('show') }
+document.addEventListener('click',e=>{
+ let add=e.target.closest('[data-add]');if(add){let p=products.find(x=>x.id===Number(add.dataset.add));if(p&&p.stock>0){cart[p.id]=(cart[p.id]||0)+1;write('amine_cart',cart);renderCart();add.textContent='تم ✓';setTimeout(()=>add.textContent='أضف +',700)}}
+ let qty=e.target.closest('[data-qty]');if(qty){let id=qty.dataset.qty;cart[id]=Math.max(0,(cart[id]||0)+Number(qty.dataset.delta));if(!cart[id])delete cart[id];write('amine_cart',cart);renderCart()}
+ let rem=e.target.closest('[data-remove]');if(rem){delete cart[rem.dataset.remove];write('amine_cart',cart);renderCart()}
+ let f=e.target.closest('[data-filter]');if(f){filter=f.dataset.filter;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('active',x===f));renderProducts()}
+ let close=e.target.closest('[data-close]');if(close)$('#'+close.dataset.close).classList.remove('show');
+ let tab=e.target.closest('[data-tab]');if(tab){adminTab=tab.dataset.tab;renderAdmin()}
+ let status=e.target.closest('[data-status]');if(status){updateOrder(status.dataset.status,status.value);renderAdmin()}
+ let save=e.target.closest('[data-save-product]');if(save){let id=Number(save.dataset.saveProduct),p=products.find(x=>x.id===id),card=save.closest('.product-admin');if(p&&card){p.price=Math.max(0,Number(card.querySelector('[data-price]').value)||0);p.stock=Math.max(0,Number(card.querySelector('[data-stock]').value)||0);p.active=card.querySelector('[data-active]').value==='1';write('amine_products',products);renderProducts();renderAdmin()}}
+ let del=e.target.closest('[data-delete-product]');if(del&&confirm('حذف هذا المنتج؟')){products=products.filter(p=>p.id!==Number(del.dataset.deleteProduct));write('amine_products',products);renderProducts();renderAdmin()}
+});
+$('#search').addEventListener('input',renderProducts);$('#sort').addEventListener('change',renderProducts);
+$('#cartOpen').onclick=openCart;$('#cartCount').onclick=openCart;
+$('#cartOverlay').addEventListener('click',e=>{if(e.target===$('#cartOverlay'))closeOverlay()});
+$('#checkout').onclick=()=>{
+ let e=entries();if(!e.length){alert('السلة فارغة');return}
+ let name=$('#customerName').value.trim(),phone=$('#customerPhone').value.trim(),city=$('#customerCity').value.trim(),address=$('#customerAddress').value.trim();
+ if(!name||!phone||!city){alert('يرجى تعبئة الاسم ورقم الهاتف والمدينة.');return}
+ let lines=e.map(x=>'• '+x.p.name+' × '+x.qty+' = '+money(x.p.price*x.qty)).join('\n');
+ let message='طلب جديد من متجر amine ezzaky\nالاسم: '+name+'\nالهاتف: '+phone+'\nالمدينة: '+city+'\nالعنوان: '+address+'\n\nالمنتجات:\n'+lines+'\n\nمجموع المنتجات: '+money(subtotal())+'\nالتوصيل: '+money(delivery())+'\nالتخفيض: '+money(discount())+'\nالمجموع النهائي: '+money(subtotal()-discount()+delivery());
+ let order={id:'AE-'+Date.now().toString().slice(-8),date:new Date().toISOString(),customer:{name,phone,city,address},items:e.map(x=>({id:x.p.id,name:x.p.name,price:x.p.price,qty:x.qty})),total:subtotal()-discount()+delivery(),status:'جديد',message};
+ orders.unshift(order);write('amine_orders',orders);
+ if(settings.whatsapp&&/^\d{10,15}$/.test(settings.whatsapp)){window.open('https://wa.me/'+settings.whatsapp+'?text='+encodeURIComponent(message),'_blank','noopener');$('#checkoutHint').textContent='تم تجهيز الطلب في واتساب. أرسله لتأكيد الطلب.'}
+ else{if(navigator.clipboard)navigator.clipboard.writeText(message).catch(()=>{});$('#checkoutHint').textContent='تم حفظ الطلب محلياً ونسخ تفاصيله إن أمكن. أضف رقم واتساب المتجر من إعدادات الإدارة لتفعيل الإرسال المباشر.';alert('تم حفظ الطلب. أضف رقم واتساب المتجر من لوحة الإدارة لإرسال الطلب مباشرة.')}
+ cart={};write('amine_cart',cart);renderCart();$('#cartCount').textContent='0';
+};
+function openAdmin(){ $('#adminWrap').classList.add('show');$('#adminLogin').hidden=false;$('#adminApp').hidden=true;$('#pin').value=''}
+function closeAdmin(){ $('#adminWrap').classList.remove('show') }
+$('#adminOpen').onclick=openAdmin;$('#adminFooter').onclick=openAdmin;$('#adminClose').onclick=closeAdmin;
+$('#adminLogin').onsubmit=e=>{e.preventDefault();if($('#pin').value===String(pin)){unlocked=true;$('#adminLogin').hidden=true;$('#adminApp').hidden=false;renderAdmin()}else alert('رمز الدخول غير صحيح')};
+function updateOrder(id,next){let o=orders.find(x=>x.id===id);if(!o)return;let before=o.status;o.status=next;if(next==='تم التسليم'&&before!=='تم التسليم'&&!o.stockDeducted){o.items.forEach(i=>{let p=products.find(p=>p.id===i.id);if(p)p.stock=Math.max(0,p.stock-i.qty)});o.stockDeducted=true}if(before==='تم التسليم'&&next!=='تم التسليم'&&o.stockDeducted){o.items.forEach(i=>{let p=products.find(p=>p.id===i.id);if(p)p.stock+=i.qty});o.stockDeducted=false}write('amine_orders',orders);write('amine_products',products)}
+function renderAdmin(){
+ if(!unlocked)return;let box=$('#adminContent');
+ if(adminTab==='dashboard'){let revenue=orders.filter(o=>o.status==='تم التسليم').reduce((s,o)=>s+o.total,0),low=products.filter(p=>p.active!==false&&p.stock<=5).length;box.innerHTML='<div class="stats"><div class="stat"><span>إجمالي الطلبات</span><b>'+orders.length+'</b></div><div class="stat"><span>طلبات قيد المعالجة</span><b>'+orders.filter(o=>o.status!=='تم التسليم'&&o.status!=='ملغي').length+'</b></div><div class="stat"><span>مبيعات مسلّمة</span><b>'+money(revenue)+'</b></div><div class="stat"><span>منتجات منخفضة المخزون</span><b>'+low+'</b></div></div><div class="admin-box"><h3>آخر الطلبات</h3>'+orders.slice(0,6).map(o=>'<p>'+esc(o.id)+' · '+esc(o.customer.name)+' · '+money(o.total)+' · '+esc(o.status)+'</p>').join('')+'</div><button class="btn" id="exportData">تصدير نسخة احتياطية JSON</button>'}
+ if(adminTab==='orders'){box.innerHTML='<div class="admin-box"><h3>إدارة الطلبات</h3><div style="overflow:auto"><table class="admin-table"><thead><tr><th>الرقم</th><th>الزبون</th><th>الهاتف</th><th>المجموع</th><th>الحالة</th></tr></thead><tbody>'+orders.map(o=>'<tr><td>'+esc(o.id)+'</td><td>'+esc(o.customer.name)+'</td><td>'+esc(o.customer.phone)+'</td><td>'+money(o.total)+'</td><td><select data-status="'+esc(o.id)+'"><option '+(o.status==='جديد'?'selected':'')+'>جديد</option><option '+(o.status==='قيد التجهيز'?'selected':'')+'>قيد التجهيز</option><option '+(o.status==='تم التسليم'?'selected':'')+'>تم التسليم</option><option '+(o.status==='ملغي'?'selected':'')+'>ملغي</option></select></td></tr>').join('')+'</tbody></table></div></div>'}
+ if(adminTab==='products'){box.innerHTML='<div class="admin-box"><h3>المنتجات والمخزون</h3>'+products.map(p=>'<div class="product-admin"><img src="'+esc(p.image)+'"><div><b>'+esc(p.name)+'</b><p>السعر <input data-price type="number" value="'+p.price+'"> المخزون <input data-stock type="number" value="'+p.stock+'"> الحالة <select data-active><option value="1" '+(p.active?'selected':'')+'>ظاهر</option><option value="0" '+(!p.active?'selected':'')+'>مخفي</option></select></p><div class="admin-actions"><button data-save-product="'+p.id+'">حفظ</button><button class="danger" data-delete-product="'+p.id+'">حذف</button></div></div></div>').join('')+'</div><div class="admin-box"><h3>إضافة منتج</h3><form id="addProduct"><div class="form-grid"><div class="field"><label>الاسم</label><input name="name" required></div><div class="field"><label>السعر</label><input name="price" type="number" required></div><div class="field"><label>الصورة (مسار assets)</label><input name="image" value="assets/potatoes.webp" required></div><div class="field"><label>المخزون</label><input name="stock" type="number" value="20"></div></div><button class="btn">إضافة المنتج</button></form></div>'}
+ if(adminTab==='settings'){box.innerHTML='<div class="admin-box"><h3>إعدادات المتجر</h3><form id="settingsForm"><div class="form-grid"><div class="field full"><label>رقم واتساب دولي بدون + (مثال 2126XXXXXXXX)</label><input name="whatsapp" value="'+esc(settings.whatsapp)+'"></div><div class="field"><label>مصاريف التوصيل (DH)</label><input name="deliveryFee" type="number" value="'+settings.deliveryFee+'"></div><div class="field"><label>التوصيل المجاني ابتداءً من</label><input name="freeDeliveryAt" type="number" value="'+settings.freeDeliveryAt+'"></div><div class="field"><label>كود التخفيض</label><input name="couponCode" value="'+esc(settings.couponCode)+'"></div><div class="field"><label>نسبة التخفيض %</label><input name="couponPercent" type="number" value="'+settings.couponPercent+'"></div><div class="field full"><label>رمز الإدارة الجديد (اختياري)</label><input name="pin" type="password" placeholder="اتركه فارغاً للإبقاء على الرمز الحالي"></div></div><button class="btn">حفظ الإعدادات</button></form></div><div class="admin-box"><button class="btn" id="exportData">تنزيل نسخة احتياطية</button></div>'}
+}
+$('#adminContent').addEventListener('submit',e=>{
+ if(e.target.id==='addProduct'){e.preventDefault();let d=Object.fromEntries(new FormData(e.target));let id=Math.max(0,...products.map(p=>p.id))+1;products.push({id,name:d.name,category:'meal',description:'منتج جديد من amine ezzaky',price:Number(d.price),unit:'القطعة',badge:'جديد',image:d.image,stock:Number(d.stock)||0,active:true});write('amine_products',products);renderProducts();renderAdmin()}
+ if(e.target.id==='settingsForm'){e.preventDefault();let d=Object.fromEntries(new FormData(e.target));settings.whatsapp=(d.whatsapp||'').replace(/\D/g,'');settings.deliveryFee=Math.max(0,Number(d.deliveryFee)||0);settings.freeDeliveryAt=Math.max(0,Number(d.freeDeliveryAt)||0);settings.couponCode=(d.couponCode||'AMINE10').toUpperCase();settings.couponPercent=Math.min(80,Math.max(0,Number(d.couponPercent)||0));if(d.pin){pin=d.pin;write('amine_admin_pin',pin)}write('amine_settings',settings);renderAdmin();alert('تم حفظ الإعدادات')}
+});
+$('#adminContent').addEventListener('click',e=>{if(e.target.id==='exportData'){let data={products,orders,settings,pin};let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='amine-ezzaky-backup.json';a.click();URL.revokeObjectURL(a.href)}});
+$('#adminContent').addEventListener('change',e=>{let s=e.target.closest('[data-status]');if(s){updateOrder(s.dataset.status,s.value);renderAdmin()}});
+document.querySelectorAll('.chip').forEach(b=>{b.onclick=()=>{filter=b.dataset.filter;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('active',x===b));renderProducts()}});
+renderProducts();renderCart();
+})();
+</script>
+</body></html>
